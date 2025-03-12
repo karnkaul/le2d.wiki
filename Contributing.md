@@ -36,5 +36,6 @@ Most other stuff is enforced by clang-format.
     * This loads validation layers and ensures correct Vulkan usage
     * Chances of validation errors are very low, but not zero
 
-![image](https://github.com/user-attachments/assets/157b7f2c-fae0-42f1-a63e-0f396b80b68b)
+![image](https://github.com/user-attachments/assets/787d9ac1-cd6d-4722-be3b-9dfdaad9c262)
+
 
