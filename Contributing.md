@@ -21,10 +21,12 @@
 * Concepts: `PascalCaseT`
 * Template parameters: `PascalCase` or `PascalCaseT`
 
+Most other stuff is enforced by clang-format.
+
 ## Filesystem
 
 * `snake_case` for all filenames (includes directories)
-* `*.hpp` / *.cpp` for C++ header / source files
+* `*.hpp` / `*.cpp` for C++ header / source files
 * Tabs for indents (enforced by editorconfig)
 * Trailing newline in text files
 
