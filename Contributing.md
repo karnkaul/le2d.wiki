@@ -30,3 +30,8 @@ Most other stuff is enforced by clang-format.
 * Tabs for indents (enforced by editorconfig)
 * Trailing newline in text files
 
+## Development
+
+* Install Vulkan SDK and keep Vulkan Configurator (`vkconfig-gui`) open while debugging/running
+    * This loads validation layers and ensures correct Vulkan usage
+    * Chances of validation errors are very low, but not zero
