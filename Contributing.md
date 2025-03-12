@@ -32,6 +32,9 @@ Most other stuff is enforced by clang-format.
 
 ## Development
 
-* Install Vulkan SDK and keep Vulkan Configurator (`vkconfig-gui`) open while debugging/running
+* Install Vulkan SDK and keep Vulkan Configurator (`vkconfig-gui`) open while debugging/running; make sure to turn on Synchronization Validation
     * This loads validation layers and ensures correct Vulkan usage
     * Chances of validation errors are very low, but not zero
+
+![image](https://github.com/user-attachments/assets/157b7f2c-fae0-42f1-a63e-0f396b80b68b)
+
